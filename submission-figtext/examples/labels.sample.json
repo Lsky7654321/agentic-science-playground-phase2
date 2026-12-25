@@ -1,0 +1,31 @@
+{
+  "labels": [
+    {
+      "id": "L1",
+      "old_text": "ug/mL",
+      "new_text": "ug/mL",
+      "lang": "en",
+      "font_size": 12,
+      "box_width": 120,
+      "must_keep": [
+        "µg/mL"
+      ]
+    },
+    {
+      "id": "L2",
+      "old_text": "CO2 emissions",
+      "new_text": "CO2 emissions",
+      "lang": "en",
+      "font_size": 12,
+      "box_width": 120
+    },
+    {
+      "id": "L3",
+      "old_text": "Concentration of the analyte in the sample",
+      "new_text": "Concentration of the analyte in the sample",
+      "lang": "en",
+      "font_size": 12,
+      "box_width": 120
+    }
+  ]
+}
