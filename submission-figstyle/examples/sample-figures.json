@@ -1,0 +1,16 @@
+{
+  "figures": [
+    {
+      "id": "fig1",
+      "svg": "figures/fig1.svg",
+      "png": "figures/fig1.png",
+      "node_count": 4,
+      "orientation": "left-to-right",
+      "palette_used": [
+        "#1f4e79",
+        "#c55a11"
+      ]
+    }
+  ],
+  "_example": true
+}
