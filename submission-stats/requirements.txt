@@ -1,0 +1,3 @@
+﻿numpy
+pandas
+# scipy 可选：有则用精确 Shapiro-Wilk
