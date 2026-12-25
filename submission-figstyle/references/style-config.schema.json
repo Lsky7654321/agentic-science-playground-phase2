@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "figstyle style configuration (series-level, reusable)",
+  "type": "object",
+  "required": [
+    "version",
+    "palette",
+    "fonts",
+    "stroke",
+    "canvas",
+    "layout"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "const": "figstyle/1"
+    },
+    "palette": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "series colour tokens (#rrggbb), index 0 primary"
+    },
+    "fonts": {
+      "type": "object"
+    },
+    "stroke": {
+      "type": "object"
+    },
+    "icons": {
+      "type": "object"
+    },
+    "canvas": {
+      "type": "object",
+      "required": [
+        "width",
+        "height"
+      ]
+    },
+    "layout": {
+      "type": "object"
+    }
+  }
+}
