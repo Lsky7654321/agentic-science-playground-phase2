@@ -1,0 +1,41 @@
+{
+  "version": "figstyle/1",
+  "palette": [
+    "#1f4e79",
+    "#c55a11",
+    "#2e7d32",
+    "#6b6b6b",
+    "#ffffff"
+  ],
+  "fonts": {
+    "family": "DejaVu Sans",
+    "title_size": 18,
+    "label_size": 12,
+    "tick_size": 10
+  },
+  "stroke": {
+    "axis": 1.0,
+    "shape": 1.5,
+    "corner_radius": 4,
+    "dash": [
+      6,
+      4
+    ]
+  },
+  "icons": {
+    "cell": "asset_cell_A",
+    "arrow": "asset_arrow"
+  },
+  "canvas": {
+    "width": 720,
+    "height": 460,
+    "background": "#ffffff",
+    "orientation": "left-to-right"
+  },
+  "layout": {
+    "direction": "left-to-right",
+    "node_count": 4,
+    "spacing": 60
+  },
+  "_example": true
+}
