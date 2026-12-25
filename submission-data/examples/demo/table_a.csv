@@ -1,0 +1,10 @@
+sample_id;site;conc (ng/mL)
+S01;North;1,5
+S02;North;-999
+S03;South;ND
+S04;South;<0,01
+S05;East;0
+S06;East;2,4
+S06;East;2,4
+S07;West; 3,1 
+S08;West;150
