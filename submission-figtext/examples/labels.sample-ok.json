@@ -1,0 +1,23 @@
+{
+  "labels": [
+    {
+      "id": "L1",
+      "old_text": "ug/mL",
+      "new_text": "µg/mL",
+      "lang": "en",
+      "font_size": 12,
+      "box_width": 120,
+      "must_keep": [
+        "µg/mL"
+      ]
+    },
+    {
+      "id": "L2",
+      "old_text": "CO2 emissions",
+      "new_text": "CO₂ emissions",
+      "lang": "en",
+      "font_size": 12,
+      "box_width": 120
+    }
+  ]
+}
