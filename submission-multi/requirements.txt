@@ -1,0 +1,3 @@
+numpy
+pandas
+# scipy 可选；matplotlib 不需要（手写 SVG）
