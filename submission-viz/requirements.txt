@@ -1,0 +1,3 @@
+﻿numpy
+pandas
+# 不需要 matplotlib；openpyxl 可选（读 xlsx）
