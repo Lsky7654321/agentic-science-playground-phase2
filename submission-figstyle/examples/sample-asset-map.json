@@ -1,0 +1,19 @@
+{
+  "version": "figstyle/1",
+  "mappings": [
+    {
+      "figure_id": "fig1",
+      "stage": "stage_1",
+      "asset_id": "asset_cell_A",
+      "required_count": 1,
+      "must_preserve": "orientation left-to-right"
+    },
+    {
+      "figure_id": "fig1",
+      "stage": "stage_2",
+      "asset_id": "asset_arrow",
+      "required_count": 3,
+      "must_preserve": "arrowhead points right"
+    }
+  ]
+}
