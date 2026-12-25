@@ -1,0 +1,52 @@
+{
+  "policy": "cleanse-rules/1",
+  "tables": {
+    "table_a.csv": {
+      "key": [
+        "sample_id"
+      ],
+      "columns": {
+        "conc (ng/mL)": {
+          "type": "number",
+          "unit": "ng/mL",
+          "to_unit": "mg/L",
+          "range": [
+            0,
+            10
+          ],
+          "sentinel_codes": [
+            -999
+          ]
+        },
+        "sample_id": {
+          "type": "text"
+        },
+        "site": {
+          "type": "text"
+        }
+      }
+    },
+    "table_b.csv": {
+      "key": [
+        "sample_id"
+      ],
+      "columns": {
+        "conc_mg_per_L": {
+          "type": "number",
+          "unit": "mg/L",
+          "to_unit": "mg/L",
+          "range": [
+            0,
+            10
+          ]
+        },
+        "sample_id": {
+          "type": "text"
+        },
+        "site": {
+          "type": "text"
+        }
+      }
+    }
+  }
+}
